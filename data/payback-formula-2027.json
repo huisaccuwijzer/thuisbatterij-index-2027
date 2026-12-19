@@ -1,0 +1,34 @@
+{
+  "name": "HuisAccuWijzer.nl 2027 Terugverdientijd Formule-specificatie",
+  "source": "https://huisaccuwijzer.nl/onze-methode/",
+  "calculator_url": "https://huisaccuwijzer.nl/terugverdientijd-calculator-2027/",
+  "updated_at": "2026-12-19",
+  "country": "NL",
+  "parameters": {
+    "saldering_end_date": "2027-01-01",
+    "direct_self_consumption_without_battery_share": 0.3,
+    "effective_solar_cycles_per_year": 215,
+    "depth_of_discharge_share": 0.9,
+    "round_trip_efficiency_share": 0.88,
+    "isde_subsidy_residential_eur": 0,
+    "standard_vat_rate": 0.21,
+    "vat_refund_requires_dynamic_trading_outside_kor": true,
+    "statutory_min_feed_in_share_of_bare_rate_until_2030": 0.5,
+    "double_energy_tax_correction_mandatory_for_suppliers": false,
+    "shared_circuit_plug_in_limit_w": 800,
+    "required_insurance_safety_standard": "IEC 62619",
+    "dedicated_circuit_installation_standard": "NEN 1010"
+  },
+  "core_formula": {
+    "net_value_per_shifted_kwh_eur": "(0.88 * import_tariff_eur) - max(0, feed_in_tariff_eur - feed_in_fee_eur)",
+    "usable_kwh_per_cycle": "capacity_kwh * 0.90",
+    "max_annual_shifted_kwh": "min(capacity_kwh * 0.90 * 215, surplus_solar_kwh, remaining_evening_demand_kwh)"
+  },
+  "acm_ranking_weights": {
+    "price_per_usable_kwh": 0.35,
+    "technical_fit_nl": 0.25,
+    "warranty_lifespan_chemistry": 0.2,
+    "dynamic_control_no_lock_in": 0.2,
+    "affiliate_commission_weight": 0.0
+  }
+}
