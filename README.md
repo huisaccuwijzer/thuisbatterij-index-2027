@@ -6,7 +6,7 @@ Onafhankelijke, openbaar controleerbare dataset met prijzen, specificaties en 20
 
 ## Kerncijfers (bijgewerkt: 2026-12-19)
 - **Aantal geverifieerde modellen:** 11 (7 stekkerbatterijen, 4 vaste systemen)
-- **Mediane richtprijs per kWh (stekkerbatterijen):** € 440/kWh
+- **Mediane richtprijs per kWh (stekkerbatterijen):** € 336/kWh
 - **Mediane richtprijs per kWh (vaste systemen incl. montage):** € 815/kWh
 - **Interactieve 2027-calculator:** [huisaccuwijzer.nl/terugverdientijd-calculator-2027/](https://huisaccuwijzer.nl/terugverdientijd-calculator-2027/)
 - **Volledige rekenmethode & ACM-weging:** [huisaccuwijzer.nl/onze-methode/](https://huisaccuwijzer.nl/onze-methode/)
@@ -27,17 +27,17 @@ Onafhankelijke, openbaar controleerbare dataset met prijzen, specificaties en 20
 
 | Merk & Model | Categorie | Capaciteit (kWh) | Richtprijs (EUR) | EUR/kWh | Max W (stopc. / groep) | Garantie | IEC 62619 | Review |
 |---|---|---:|---:|---:|---:|---:|---|---|
-| **HomeWizard Plug-In Battery** | Stekker | 2.7–10.8 | € 1.195 | € 443 | 800 / 800 W | 2 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/homewizard-plug-in-battery/) |
-| **Marstek Venus E 3.0** | Stekker | 5.12–15.36 | € 2.000–€ 2.500 | € 440 | 800 / 2500 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/marstek-venus-e-3/) |
+| **HomeWizard Plug-In Battery** | Stekker | 2.7–10.8 | € 1.095 | € 406 | 800 / 800 W | 2 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/homewizard-plug-in-battery/) |
+| **Marstek Venus E 3.0** | Stekker | 5.12–15.36 | € 999–€ 1.150 | € 215 | 800 / 2500 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/marstek-venus-e-3/) |
 | **AlphaESS VitaPower 3600 AC** | Stekker | 4.0–16.0 | € 999–€ 3.996 | € 250 | 800 / 3680 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/alphaess-vitapower-3600-ac/) |
 | **EcoFlow STREAM AC 5000** | Stekker | 5.02–15.07 | € 1.399–€ 3.698 | € 279 | 800 / 3000 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/ecoflow-stream-ac/) |
 | **Zendure SolarFlow 2400 AC** | Stekker | 2.88–17.28 | € 969–€ 4.125 | € 336 | 800 / 2400 W | 10 jr | Opvragen | [Review](https://huisaccuwijzer.nl/modellen/zendure-solarflow-2400-ac/) |
-| **Zendure SolarFlow Hyper 2000** | Stekker | 1.92–7.68 | € 1.350–€ 2.900 | € 560 | 800 / 1200 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/zendure-solarflow-hyper/) |
-| **Anker SOLIX Solarbank 2 AC / Pro** | Stekker | 1.6–9.6 | € 1.200–€ 2.800 | € 620 | 800 / 1200 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/anker-solix-solarbank-2/) |
+| **Zendure SolarFlow Hyper 2000** | Stekker | 1.92–7.68 | € 1.159–€ 2.597 | € 510 | 800 / 1200 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/zendure-solarflow-hyper/) |
+| **Anker SOLIX Solarbank 2 AC / Pro** | Stekker | 1.6–9.6 | € 599–€ 2.500 | € 520 | 800 / 1200 W | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/anker-solix-solarbank-2/) |
 | **Sigenergy SigenStor (5-in-1)** | Vast | 6.0–54.0 | € 4.700–€ 12.500 | € 850 | Vast (10000 W) | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/sigenergy-sigenstor/) |
 | **Tesla Powerwall 3** | Vast | 13.5–94.5 | € 9.000–€ 13.500 | € 780 | Vast (11040 W) | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/tesla-powerwall-3/) |
 | **Enphase IQ Battery 5P** | Vast | 5.0–20.0 | € 5.000–€ 11.000 | € 980 | Vast (3840 W) | 15 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/enphase-iq-battery-5p/) |
-| **Zonneplan Nexus Thuisbatterij** | Vast | 10.0–20.0 | € 5.800–€ 9.500 | € 580 | Vast (5000 W) | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/zonneplan-nexus/) |
+| **Zonneplan Nexus Thuisbatterij** | Vast | 10.0–20.0 | € 5.675–€ 8.821 | € 568 | Vast (5000 W) | 10 jr | Ja | [Review](https://huisaccuwijzer.nl/modellen/zonneplan-nexus/) |
 
 ## Verdieping op HuisAccuWijzer.nl
 - [Beste stekkerbatterijen 2027 (800 W & IEC 62619)](https://huisaccuwijzer.nl/stekkerbatterij/)
